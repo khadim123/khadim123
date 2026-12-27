@@ -114,6 +114,7 @@ Four production products, live and in use:
 | [**Swiss LeadGen Pro**](https://github.com/khadim123/lead_generation_platform-public) | B2B lead engine for the Swiss market — multi-step qualification funnels, Prisma-backed |
 | [**Actiness Méthode**](https://github.com/khadim123/Actiness_methode_public) | Coaching platform source — automated Stripe-to-onboarding pipeline |
 | [**Freelance Auto-Apply**](https://github.com/khadim123/freelance-auto-apply-public) | Chrome MV3 extension — AI-scored job matching and proposal generation |
+| [**YouTube MCP Server**](https://github.com/khadim123/youtube-mcp) | Local MCP server for YouTube Data API v3 + Analytics — video management, scheduling, thumbnails, channel analytics. Python stdlib only, OAuth2, 23 offline tests |
 
 ## 📊 Activity
 
